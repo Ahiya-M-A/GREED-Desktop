@@ -1,0 +1,25 @@
+# Build output and IDE state
+**/bin/
+**/obj/
+.vs/
+artifacts/
+.dotnet-home/
+.nuget/
+
+# User-specific project settings and generated caches
+*.user
+*.cache
+
+# Certificates and packaged release output must not enter source control
+*.pfx
+*.p12
+*.cer
+*.msix
+*.msixbundle
+*.appx
+*.appxbundle
+*.appinstaller
+
+# Nested checkout and generated previews in this workspace
+/cast/
+/preview/

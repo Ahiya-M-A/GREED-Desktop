@@ -1,0 +1,29 @@
+<Application x:Class="GREED.Desktop.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             ShutdownMode="OnMainWindowClose">
+  <Application.Resources>
+    <SolidColorBrush x:Key="GreedBackground" Color="#101114" />
+    <SolidColorBrush x:Key="GreedSurface" Color="#191B20" />
+    <SolidColorBrush x:Key="GreedCard" Color="#22252C" />
+    <SolidColorBrush x:Key="GreedAccent" Color="#7657FF" />
+    <SolidColorBrush x:Key="GreedText" Color="#FFFFFF" />
+    <SolidColorBrush x:Key="GreedMuted" Color="#A0A4AE" />
+    <Style TargetType="Button">
+      <Setter Property="Foreground" Value="{StaticResource GreedText}" />
+      <Setter Property="Background" Value="{StaticResource GreedAccent}" />
+      <Setter Property="BorderThickness" Value="0" />
+      <Setter Property="Padding" Value="14,9" />
+      <Setter Property="Cursor" Value="Hand" />
+      <Setter Property="Template">
+        <Setter.Value>
+          <ControlTemplate TargetType="Button">
+            <Border Background="{TemplateBinding Background}" CornerRadius="8" Padding="{TemplateBinding Padding}">
+              <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" />
+            </Border>
+          </ControlTemplate>
+        </Setter.Value>
+      </Setter>
+    </Style>
+  </Application.Resources>
+</Application>

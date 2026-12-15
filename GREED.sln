@@ -1,0 +1,42 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.12.12412.261 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GREED.Desktop", "src\GREED.Desktop\GREED.Desktop.csproj", "{8C43E576-985D-4137-A3C7-40D88E4D13F5}"
+EndProject
+Project("{C7167F0D-BC9F-4E6E-AFE1-012C56B48DB5}") = "GREED.Package", "packaging\GREED.Package\GREED.Package.wapproj", "{5BCA4B46-F49F-4A91-B090-3278331F4348}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8C43E576-985D-4137-A3C7-40D88E4D13F5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8C43E576-985D-4137-A3C7-40D88E4D13F5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8C43E576-985D-4137-A3C7-40D88E4D13F5}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{8C43E576-985D-4137-A3C7-40D88E4D13F5}.Debug|x64.Build.0 = Debug|Any CPU
+		{8C43E576-985D-4137-A3C7-40D88E4D13F5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8C43E576-985D-4137-A3C7-40D88E4D13F5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8C43E576-985D-4137-A3C7-40D88E4D13F5}.Release|x64.ActiveCfg = Release|Any CPU
+		{8C43E576-985D-4137-A3C7-40D88E4D13F5}.Release|x64.Build.0 = Release|Any CPU
+		{5BCA4B46-F49F-4A91-B090-3278331F4348}.Debug|Any CPU.ActiveCfg = Debug|x64
+		{5BCA4B46-F49F-4A91-B090-3278331F4348}.Debug|Any CPU.Build.0 = Debug|x64
+		{5BCA4B46-F49F-4A91-B090-3278331F4348}.Debug|Any CPU.Deploy.0 = Debug|x64
+		{5BCA4B46-F49F-4A91-B090-3278331F4348}.Debug|x64.ActiveCfg = Debug|x64
+		{5BCA4B46-F49F-4A91-B090-3278331F4348}.Debug|x64.Build.0 = Debug|x64
+		{5BCA4B46-F49F-4A91-B090-3278331F4348}.Release|Any CPU.ActiveCfg = Release|x64
+		{5BCA4B46-F49F-4A91-B090-3278331F4348}.Release|Any CPU.Build.0 = Release|x64
+		{5BCA4B46-F49F-4A91-B090-3278331F4348}.Release|Any CPU.Deploy.0 = Release|x64
+		{5BCA4B46-F49F-4A91-B090-3278331F4348}.Release|x64.ActiveCfg = Release|x64
+		{5BCA4B46-F49F-4A91-B090-3278331F4348}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1005A464-F163-4D75-BB02-D5B8B67EDD0F}
+	EndGlobalSection
+EndGlobal
