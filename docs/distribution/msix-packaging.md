@@ -28,6 +28,8 @@ After a signed build, run the verifier from PowerShell with the package path and
 
 ## Signing and release pipeline
 
+The repository now includes `.github/workflows/build-msix.yml`, which builds an x64 unsigned test MSIX on GitHub Actions and retains it as a CI artifact. This is a build check, not a signing or public-release workflow. Once a trusted signing service approves GREED, extend the release workflow with its protected signing request and publish only after signature verification.
+
 Use a controlled CI release job with pinned build tools and dependencies:
 
 1. Build the WPF app and publish the package architecture-specific output (x64 and ARM64) without trimming or single-file bundling.

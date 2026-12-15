@@ -1,6 +1,6 @@
 # GREED Desktop
 
-Windows MSIX packaging and signing guidance is in [docs/distribution/msix-packaging.md](docs/distribution/msix-packaging.md). The project's [code-signing policy](docs/distribution/code-signing-policy.md) explains release requirements. The packaging project is `packaging/GREED.Package` and retains the existing WPF application as its referenced app.
+Windows MSIX packaging and signing guidance is in [docs/distribution/msix-packaging.md](docs/distribution/msix-packaging.md). The project's [code-signing policy](docs/distribution/code-signing-policy.md) explains release requirements, and [PRIVACY.md](PRIVACY.md) describes current local data handling. The packaging project is `packaging/GREED.Package` and retains the existing WPF application as its referenced app.
 
 GREED is a Windows 10/11 remote connectivity platform. This repository keeps the Phase 1 WPF foundation and adds the desktop side of Phase 2 discovery and authenticated pairing.
 
