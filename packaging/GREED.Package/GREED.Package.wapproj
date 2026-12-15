@@ -22,13 +22,13 @@
     <TargetPlatformVersion>10.0.26100.0</TargetPlatformVersion>
     <TargetPlatformMinVersion>10.0.19041.0</TargetPlatformMinVersion>
     <DefaultLanguage>en-US</DefaultLanguage>
-    <AppxPackageSigningEnabled>True</AppxPackageSigningEnabled>
+    <!-- Produce an unsigned build artifact. Release signing is performed by the trusted signing service after packaging. -->
+    <AppxPackageSigningEnabled>false</AppxPackageSigningEnabled>
     <GenerateAppInstallerFile>false</GenerateAppInstallerFile>
     <AppxBundle>Never</AppxBundle>
     <AppxPackageDir>$(SolutionDir)artifacts\msix\</AppxPackageDir>
     <AppxSymbolPackageEnabled>false</AppxSymbolPackageEnabled>
     <EntryPointProjectUniqueName>..\..\src\GREED.Desktop\GREED.Desktop.csproj</EntryPointProjectUniqueName>
-    <PackageCertificateThumbprint>2E5BCEF8B2521C5821331C0E214AECF05AB7D06D</PackageCertificateThumbprint>
     <AppxPackageSigningTimestampDigestAlgorithm>SHA256</AppxPackageSigningTimestampDigestAlgorithm>
     <AppxAutoIncrementPackageRevision>True</AppxAutoIncrementPackageRevision>
     <GenerateTestArtifacts>False</GenerateTestArtifacts>
@@ -43,7 +43,6 @@
     <Content Include="Assets\Square310x310Logo.png" />
     <Content Include="Assets\Wide310x150Logo.png" />
     <Content Include="Assets\StoreLogo.png" />
-    <None Include="GREED.Package_TemporaryKey.pfx" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\..\src\GREED.Desktop\GREED.Desktop.csproj">
